@@ -1,0 +1,21 @@
+{
+  "beschreibung": "KI-Slicer für 3D-Drucker (Kobra 3 V2 + ACE): Platte, Slicen, Drucken über LAN, KI-Konstrukteur",
+  "tester_text": "Bitte besonders testen: Drucker im WLAN finden und verbinden (LAN-Modus am Kobra einschalten), ein Modell slicen und drucken, den KI-Konstrukteur (Vorbereiten › Teile). Rückmeldung im Programm unter Einstellungen › Rückmeldung.",
+  "links": [
+    {
+      "name": "📘 Kurzanleitung",
+      "url": "https://github.com/tinoknopp-rgb/Nozzlenatter-Updates#readme",
+      "info": "Download, Funktionen, Rückmeldung"
+    },
+    {
+      "name": "🧳 Portable",
+      "url": "https://github.com/tinoknopp-rgb/Nozzlenatter-Updates/releases/latest/download/Nozzlenatter-Portable.exe",
+      "info": "Ohne Installation"
+    },
+    {
+      "name": "📄 Quellcode (AGPL)",
+      "url": "https://github.com/tinoknopp-rgb/Nozzlenatter-Updates/releases/latest/download/Nozzlenatter-Quellcode.zip",
+      "info": "Für die Lizenz"
+    }
+  ]
+}
